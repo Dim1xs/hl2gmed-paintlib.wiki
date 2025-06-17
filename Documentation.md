@@ -1,16 +1,16 @@
 # Navigation
 | **Functions**      |
 |--------------------|
-| [*paint.CreateFont*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintcreatefont-string-fontname-table-fontdata-) |
-| [*paint.GetFont*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintgetfont-string-fontname-)    |
-| [*paint.Box*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintbox-table-boxdata-boolean-outline-)        |
-| [*paint.RoundedBox*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintroundedbox-table-boxdata-boolean-outline-) |
-| [*paint.Text*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#painttext-table-textdata-)       |
-| [*paint.TextShadow*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#painttextshadow-table-textdata-number-distance-) |
+| [*paint.CreateFont*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintcreatefont-string-fontname-table-fontdata-) |
+| [*paint.GetFont*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintgetfont-string-fontname-)    |
+| [*paint.Box*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintbox-table-boxdata-boolean-outline-)        |
+| [*paint.RoundedBox*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintroundedbox-table-boxdata-boolean-outline-) |
+| [*paint.Text*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#painttext-table-textdata-)       |
+| [*paint.TextShadow*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#painttextshadow-table-textdata-number-distance-) |
 | **Structures**     |
-| [*fontData*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#fontdata)         |
-| [*boxData*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#boxdata)          |
-| [*textData*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#textdata)         |
+| [*fontData*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#fontdata)         |
+| [*boxData*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#boxdata)          |
+| [*textData*](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#textdata)         |
 
 # Functions
 ### `paint.CreateFont( string: fontName, table: fontData )`
@@ -86,7 +86,7 @@ end)
 
 # Structures
 ## fontData
-> for [paint.CreateFont](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintcreatefont-string-fontname-table-fontdata-)
+> for [paint.CreateFont](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintcreatefont-string-fontname-table-fontdata-)
 
 | type    | name      | description                        |
 |---------|-----------|------------------------------------|
@@ -105,7 +105,7 @@ end)
 | boolean | additive  | additive rendering                 |
 | boolean | outline   | black outline                      |
 ## boxData
-> for [paint.Box](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintbox-table-boxdata-boolean-outline-) and [paint.RoundedBox](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#paintroundedbox-table-boxdata-boolean-outline-)
+> for [paint.Box](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintbox-table-boxdata-boolean-outline-) and [paint.RoundedBox](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#paintroundedbox-table-boxdata-boolean-outline-)
 
 | type   | name          | description                                                    |
 |--------|---------------|----------------------------------------------------------------|
@@ -116,7 +116,7 @@ end)
 | Color  | color         | primary box color                                              |
 | Color  | outline_color | color of box outline<br> *only if you enabled it*              |
 ## textData
-> for [paint.Text](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#painttext-table-textdata-) and [paint.TextShadow](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/_new#painttextshadow-table-textdata-number-distance-)
+> for [paint.Text](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#painttext-table-textdata-) and [paint.TextShadow](https://github.com/Dim1xs/hl2gmed-paintlib/wiki/Documentation#painttextshadow-table-textdata-number-distance-)
 
 | type   | name  | description                                                    |
 |--------|-------|----------------------------------------------------------------|
